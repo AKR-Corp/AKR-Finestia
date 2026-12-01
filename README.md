@@ -7,7 +7,7 @@
 **Suivez vos comptes, vos revenus et vos dépenses, du temps de travail jusqu'au budget.**
 
 ![Version](https://img.shields.io/github/v/release/AKR-Corp/AKR-Finestia?label=version&include_prereleases&color=orange)
-![Platform](https://img.shields.io/badge/plateformes-Windows%20%7C%20macOS-blue)
+![Platform](https://img.shields.io/badge/plateformes-Windows%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS%20%7C%20watchOS%20%7C%20visionOS-blue)
 ![Licence](https://img.shields.io/badge/licence-propriétaire-red)
 [![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/softs/Finestia/fr/)
 [![App Store](https://img.shields.io/badge/App%20Store-disponible-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/akr-finestia/id6825241417)
@@ -26,7 +26,7 @@
 
 **AKR Finestia** est votre application de gestion financière personnelle. Elle rassemble en un seul endroit votre **calendrier de travail**, vos **contrats**, vos **comptes** et toutes vos **opérations**, pour savoir précisément ce que vous gagnez, ce que vous dépensez et où va votre argent.
 
-Entièrement repensée dans sa version 3, avec une nouvelle interface claire et moderne, elle fonctionne **directement sur votre ordinateur**, sous **Windows** comme sous **macOS** : vos données restent chez vous, avec sauvegardes automatiques et, si vous le souhaitez, sauvegarde en ligne via votre compte AKR.
+Entièrement repensée dans sa version 3, avec une nouvelle interface claire et moderne, elle fonctionne **directement sur vos appareils**, sous **Windows** et **macOS** comme sur **iPhone**, **iPad**, **Apple Watch** et **Apple Vision Pro** : vos données restent chez vous, avec sauvegardes automatiques et, si vous le souhaitez, sauvegarde en ligne via votre compte AKR.
 
 ## 🚀 Fonctionnalités
 
@@ -63,7 +63,7 @@ Logiciel dédié
 <h3> Sur l'App Store</h3>
 <a href="https://apps.apple.com/app/akr-finestia/id6825241417">👉 <b>Télécharger sur l'App Store</b></a>
 <br><br>
-💻 macOS
+💻 macOS · 📱 iPhone · iPad · ⌚ Apple Watch · 🥽 Apple Vision Pro
 </div>
 </td>
 </tr>
